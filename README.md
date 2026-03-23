@@ -1,61 +1,97 @@
-# QA-Testing-Portfolio
+# QA Testing Portfolio 
 
 ## Overview
 
-This repository showcases my hands-on experience in **Manual Testing and basic Automation Testing** across web applications and a 3D game project.
-The portfolio includes test case design, bug reporting, API testing, and real testing scenarios following standard QA practices.
+This repository demonstrates my hands-on experience in **Manual Testing and basic Automation Testing** across web applications and a 3D game project.
+
+The portfolio reflects real QA activities including:
+
+* Test case design and execution
+* Bug reporting and tracking
+* API testing
+* Automation testing using Katalon and Selenium
+
+---
+
+## Repository Structure
+
+* **Profiles/**
+  Contains execution profiles and environment configurations used in **Katalon Studio**.
+
+* **Test Cases/**
+  Includes automated test cases built using **Katalon Studio**, covering core user flows such as Login, Search, and Pin interaction.
+
+* **TestingClass/**
+  Contains automation scripts implemented using **Selenium (Java)** for basic web testing scenarios.
+
+* **Baocaotest.xlsx**
+  Test execution report including:
+
+  * Test case results (Pass/Fail)
+  * Test summary dashboard
+  * Execution tracking
+
+* **Test data.xlsx**
+  Test data used for validation, including:
+
+  * Valid inputs
+  * Invalid inputs
+  * Boundary test data
+
+* **README.md**
+  Documentation of the testing portfolio
 
 ---
 
 ## Scope of Testing
 
-### 1. Web Application Testing (Pinterest)
+### Web Application Testing – Pinterest
 
-#### Authentication
+#### 1. Authentication
 
 * Login with valid/invalid credentials
-* Google and phone login
+* Login via Google and phone number
 * Forgot password flow
 * Input validation (empty, format, length)
 * Security testing (Brute-force, SQL Injection, XSS)
 
-#### Search
+#### 2. Search
 
-* Search with valid/invalid keywords
-* Special characters and long input
+* Keyword-based search
+* Handling empty and invalid inputs
+* Special characters and long inputs
 * Case sensitivity and trimming
-* Performance under repeated searches
 
-#### Pin Interaction
+#### 3. Pin Interaction
 
 * Save/Unsave pins
-* Like and comment
-* Duplicate actions handling
-* Input validation for comments
+* Like and comment features
+* Duplicate action handling
+* Input validation
 
-#### Profile
+#### 4. Profile
 
 * Update user information
-* Upload avatar
+* Avatar upload
 * Input validation and edge cases
 
-#### Board
+#### 5. Board
 
 * Create, rename, delete boards
-* Add/remove pins
+* Add pins to boards
 
-#### UI/UX
+#### 6. UI/UX Testing
 
-* Button behavior
+* Button functionality
+* Navigation flow
 * Responsive layout
-* Navigation and footer links
 
-#### Security Testing
+#### 7. Security Testing
 
 * SQL Injection
 * Cross-site scripting (XSS)
 * Session timeout
-* Brute-force protection
+* Brute-force attack prevention
 
 ---
 
@@ -63,64 +99,102 @@ The portfolio includes test case design, bug reporting, API testing, and real te
 
 ### Test Cases
 
-Structured test cases covering major functionalities:
+Test cases are designed based on real scenarios and include:
 
-* Authentication
-* Search
-* Pin interaction
-* Profile and Board
+* Functional testing
+* Edge cases and negative scenarios
+* Validation and security cases
 
-Each test case includes:
+Each test case contains:
 
-* Test steps
+* Clear steps
 * Expected results
-* Priority and execution status
+* Priority
+* Execution status
+
+---
+
+### Automation Testing
+
+#### Katalon Studio
+
+* Automated test cases stored in **Test Cases/**
+* Covers basic workflows such as login and search
+
+#### Selenium
+
+* Automation scripts implemented in **TestingClass/**
+* Demonstrates understanding of element handling and test flow
+
+---
+
+### Test Data
+
+Prepared datasets stored in Excel, supporting:
+
+* Positive test scenarios
+* Negative test scenarios
+* Boundary testing
+
+---
+
+### Test Reports
+
+Execution results documented in:
+**Baocaotest.xlsx**
+
+Includes:
+
+* Total test cases
+* Pass/Fail statistics
+* Execution summary
+
+---
+
+## Additional Testing Experience
+
+### API Testing
+
+Performed using Postman and SwaggerUI:
+
+* API request validation
+* Response status and data verification
+* Testing before UI integration
+
+🔗 API Collection: https://docs.google.com/spreadsheets/d/1yqQAKrgF9DUIqyss2IWYRAODl6432cLnKjSyE5ncfXQ/edit?usp=sharing
+
+---
+
+### Game Testing – "Pho Xua" (3D Game)
+
+* Gameplay testing (core mechanics)
+* Collision and interaction testing
+* UI transitions and user experience
+* Scene loading and rendering validation
+
+🔗 Test Scenarios: https://docs.google.com/spreadsheets/d/1HwpQxAoAVcO16bk7F8t6lnOr7Bpeslde1KsZrWnHKz8/edit?usp=sharing
 
 ---
 
 ### Bug Reports
 
-Detailed bug reports including:
+Documented bugs include:
 
-* Steps to reproduce
-* Expected vs Actual results
+* Detailed steps to reproduce
+* Expected vs actual results
 * Severity and priority
 * Supporting screenshots
 
-🔗 Bug log sample (Kaizen format): https://docs.google.com/spreadsheets/d/1TMYFOt3sj4glR3EXhYEFKxcfGMqeVAjEJbgZkADePvk/edit?gid=1871545143#gid=1871545143
-
----
-
-### API Testing
-
-Basic API testing performed using Postman:
-
-* Request validation
-* Response status and data verification
-* Testing before UI integration
-
-🔗 API testing collection: https://docs.google.com/spreadsheets/d/1BwLQ1qGFF4ylIOR8ITR1N2rrynGmg6Df5vlPBIdg3G4/edit?gid=0#gid=0
-
----
-
-### Game Testing (3D Project – "Pho Xua")
-
-Testing conducted for a 3D game project:
-
-* Gameplay mechanics
-* Object collision and interaction
-* UI transitions and user experience
-* Scene loading and rendering
-
-🔗 Test scenarios: https://docs.google.com/spreadsheets/d/1HwpQxAoAVcO16bk7F8t6lnOr7Bpeslde1KsZrWnHKz8/edit?usp=sharing
+🔗 Bug Log (Kaizen): https://docs.google.com/spreadsheets/d/1TMYFOt3sj4glR3EXhYEFKxcfGMqeVAjEJbgZkADePvk/edit?usp=sharing
 
 ---
 
 ## Tools & Technologies
 
 * JIRA (Bug tracking)
-* Postman, SwaggerUI (API Testing)
-* Selenium IDE, Katalon Studio (Automation basics)
+* Postman, SwaggerUI (API testing)
+* Selenium (Java)
+* Katalon Studio
 * Chrome DevTools
 * GitHub
 
@@ -128,11 +202,11 @@ Testing conducted for a 3D game project:
 
 ## Key Learnings
 
-* Understanding of SDLC and STLC processes
-* Ability to design effective test cases based on requirements
+* Strong understanding of SDLC and STLC
+* Ability to design structured and effective test cases
 * Experience in identifying and reporting bugs clearly
-* Exposure to API testing and automation basics
-* Strong attention to detail and problem-solving mindset
+* Exposure to automation testing tools
+* Improved analytical thinking and attention to detail
 
 ---
 
